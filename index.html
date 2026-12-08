@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="苑轩昊的在线简历，包含研究项目、实习和教育经历。">
+  <title>苑轩昊 · 在线简历</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="art.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header wrap" id="top">
+    <a class="wordmark" href="./" lang="en">Xuanhao Yuan</a>
+    <nav aria-label="主导航">
+      <a href="#experience">实习经历</a>
+      <a href="#projects">项目经历</a>
+      <a href="#education">教育经历</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="name">
+      <h1 id="name">苑轩昊</h1>
+      <p class="intro-role">
+        <span lang="en">AI Research Engineer</span>
+        <span class="intro-divider" aria-hidden="true">|</span>
+        <span class="intro-focus">生成模型研发 · Agent 系统与智能交互</span>
+      </p>
+      <div class="profile-links" role="group" aria-label="联系方式与简历">
+        <span class="profile-item" lang="en">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M9 19c-4.3 1.5-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.8A5.3 5.3 0 0 0 19 5a4.9 4.9 0 0 0-.1-3.7s-1.1-.3-3.8 1.4a13.4 13.4 0 0 0-7 0C5.4 1 4.3 1.3 4.3 1.3A4.9 4.9 0 0 0 4.2 5a5.3 5.3 0 0 0-1.4 3.7c0 5.3 3.2 6.5 6.2 6.8a3.4 3.4 0 0 0-.9 2.6V22"/>
+          </svg>
+          <span class="profile-value">https://github.com/Ruixywie</span>
+        </span>
+        <a class="profile-item" href="assets/xuanhao-yuan-cv.pdf" type="application/pdf">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8m-8 4h8"/>
+          </svg>
+          简历<span class="file-format">PDF</span>
+        </a>
+        <span class="profile-item">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="m3 7 9 6 9-6"/>
+          </svg>
+          <span class="profile-value">2058974014@qq.com</span>
+        </span>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">实习经历</h2>
+      <div class="card-grid" id="experience-grid"></div>
+      <noscript><p>开启 JavaScript 后可浏览实习经历。</p></noscript>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">项目经历</h2>
+      <div class="card-grid" id="project-grid"></div>
+      <noscript><p>开启 JavaScript 后可浏览项目详情。</p></noscript>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">教育经历</h2>
+      <div class="resume-list">
+        <article class="entry education-entry">
+          <div class="entry-identity">
+            <h3 class="entry-title">南洋理工大学 <span class="school-code">NTU</span></h3>
+            <p class="entry-role">生物医学数据科学 · 硕士</p>
+          </div>
+          <span class="date">2025.08 – 2027.01</span>
+        </article>
+        <article class="entry education-entry">
+          <div class="entry-identity">
+            <h3 class="entry-title">华南理工大学 <span class="school-code">SCUT</span></h3>
+            <p class="entry-role">数据科学与大数据技术 · 本科</p>
+          </div>
+          <span class="date">2021.09 – 2025.07</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><span>苑轩昊</span><a href="#top">返回顶部</a></footer>
+
+  <template id="resume-card">
+    <article>
+      <a class="resume-card">
+        <div class="card-art" aria-hidden="true"><canvas></canvas></div>
+        <div class="card-copy">
+          <h3 class="card-title"></h3>
+          <p class="card-meta"></p>
+          <p class="card-summary"></p>
+        </div>
+      </a>
+    </article>
+  </template>
+</body>
+</html>

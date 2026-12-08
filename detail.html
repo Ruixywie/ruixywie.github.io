@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>经历详情 · 苑轩昊</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="art.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header wrap" id="top">
+    <a class="wordmark" href="./" lang="en">Xuanhao Yuan</a>
+    <nav aria-label="主导航">
+      <a href="./#experience" id="experience-nav">实习经历</a>
+      <a href="./#projects" id="project-nav">项目经历</a>
+      <a href="./#education">教育经历</a>
+    </nav>
+  </header>
+
+  <main class="wrap detail" id="main">
+    <a class="breadcrumb" id="detail-back" href="./">返回首页</a>
+    <article id="resume-detail" hidden>
+      <div class="detail-header">
+        <div class="detail-intro">
+          <p class="detail-kind" id="detail-kind"></p>
+          <h1 id="detail-title"></h1>
+          <p class="detail-lead" id="detail-lead"></p>
+          <ul class="tags" id="detail-tags" aria-label="涉及技术"></ul>
+        </div>
+        <div class="card-art detail-art" aria-hidden="true"><canvas></canvas></div>
+      </div>
+      <div class="case-layout">
+        <nav class="case-outline" aria-label="本页目录">
+          <p>本页目录</p>
+          <ul id="detail-outline"></ul>
+        </nav>
+        <div class="detail-body">
+          <div id="detail-body"></div>
+          <section id="detail-comparison" hidden>
+            <h2>模型对照</h2>
+          </section>
+          <section id="detail-resources" hidden>
+            <h2>项目资料</h2>
+            <ul class="resource-list"></ul>
+          </section>
+        </div>
+      </div>
+      <div class="detail-links">
+        <a class="text-link" id="next-entry"></a>
+      </div>
+    </article>
+    <div id="entry-missing" hidden><h1>未找到该条目</h1><p>可以返回首页浏览实习及项目经历。</p></div>
+    <noscript><h1>经历详情</h1><p>开启 JavaScript 后可查看条目内容。</p></noscript>
+  </main>
+
+  <footer class="site-footer wrap"><span>苑轩昊</span><a href="#top">返回顶部</a></footer>
+
+  <template id="detail-table">
+    <div class="case-table-wrap">
+      <table class="comparison-table">
+        <caption></caption>
+        <thead><tr></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </template>
+</body>
+</html>
